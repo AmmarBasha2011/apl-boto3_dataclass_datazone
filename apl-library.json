@@ -1,20 +1,20 @@
 {
-  "name": "boto3_dataclass_datazone",
-  "package": "boto3_dataclass_datazone",
-  "version": "1.0.0",
-  "title": "مكتبة boto3_dataclass_datazone للغة APL",
-  "description": "مكتبة boto3_dataclass_datazone للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_datazone.",
-  "entry": "boto3_dataclass_datazone_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boto3_dataclass_datazone"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boto3_dataclass_datazone"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_datazone"
+ "name": "boto3_dataclass_datazone",
+ "package": "boto3_dataclass_datazone",
+ "version": "1.0.0",
+ "title": "مكتبة boto3_dataclass_datazone للغة APL",
+ "description": "موديلات dataclass لخدمة datazone في boto3 بأسماء عربية: خصائص OAuth2 ومخرجاتها.",
+ "entry": "boto3_dataclass_datazone_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boto3_dataclass_datazone"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boto3_dataclass_datazone"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_datazone"
 }
